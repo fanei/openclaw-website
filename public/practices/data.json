@@ -4,7 +4,7 @@
     "title": "VisionClaw",
     "description": "Real-time AI assistant for Meta Ray-Ban smart glasses -- voice + vision + agentic actions via Gemini Live and OpenClaw",
     "url": "https://github.com/Intent-Lab/VisionClaw",
-    "stars": 2682,
+    "stars": 2683,
     "author": "Intent-Lab",
     "language": "TypeScript",
     "topics": [],
@@ -14,7 +14,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/Intent-Lab/VisionClaw.git\ncd VisionClaw\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1152654395",
@@ -42,7 +42,7 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/composio-community/secure-openclaw.git\ncd secure-openclaw\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1189465288",
@@ -81,7 +81,7 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/swapperfinance/swapper-toolkit.git\ncd swapper-toolkit\n",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1150995498",
@@ -105,7 +105,7 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/smallnest/goclaw.git\ncd goclaw\n",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1147477063",
@@ -132,14 +132,14 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/hashgraph-online/registry-broker-skills.git\ncd registry-broker-skills\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1143206796",
     "title": "memUBot",
     "description": "The Enterprise-Ready OpenClaw. Your Proactive AI Assistant That Remembers Everything",
     "url": "https://github.com/NevaMind-AI/memUBot",
-    "stars": 470,
+    "stars": 469,
     "author": "NevaMind-AI",
     "language": "TypeScript",
     "topics": [
@@ -155,7 +155,7 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/NevaMind-AI/memUBot.git\ncd memUBot\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1167133717",
@@ -179,7 +179,7 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/Runchuan-BU/BioClaw.git\ncd BioClaw\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1157128270",
@@ -196,7 +196,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/andyhuo520/openclaw-assistant-mvp.git\ncd openclaw-assistant-mvp\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1158687689",
@@ -213,7 +213,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/modem-dev/baudbot.git\ncd baudbot\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1146891512",
@@ -230,7 +230,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/serhanekicii/openclaw-helm.git\ncd openclaw-helm\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1148161052",
@@ -255,14 +255,14 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/freema/openclaw-mcp.git\ncd openclaw-mcp\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1248766276",
     "title": "octo-agent",
     "description": "Open-source, single-binary, self-hosted AI agent — your models and data stay on your machine. A coding agent on par with Claude Code and a personal assistant lighter than OpenClaw, across eight interfaces (TUI, CLI, Web, desktop, IM, VS Code, Obsidian, Mobile), all in one MIT-licensed Go binary running on any model.",
     "url": "https://github.com/open-octo/octo-agent",
-    "stars": 165,
+    "stars": 166,
     "author": "open-octo",
     "language": "Go",
     "topics": [
@@ -284,7 +284,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/open-octo/octo-agent.git\ncd octo-agent\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1143330984",
@@ -313,7 +313,7 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/essamamdani/openclaw-coolify.git\ncd openclaw-coolify\n\nchmod +x setup.sh\n./setup.sh",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1190452999",
@@ -352,7 +352,7 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/codeking-ai/cligate.git\ncd cligate\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1173963873",
@@ -378,7 +378,7 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/NanoFlow-io/Clawdboss.git\ncd Clawdboss\n\nchmod +x setup.sh\n./setup.sh",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1293047359",
@@ -403,7 +403,7 @@
       "社区热门"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/TristanBrotherton/openclaw-voice-call-realtime.git\ncd openclaw-voice-call-realtime\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1166415977",
@@ -441,7 +441,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/MCERQUA/OpenVoiceUI.git\ncd OpenVoiceUI\n\npip install -r requirements.txt\npython main.py",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1177985578",
@@ -476,7 +476,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/ZeroLu/awesome-openclaw.git\ncd awesome-openclaw\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1145817719",
@@ -492,7 +492,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/jdhill777/openclaw-unraid.git\ncd openclaw-unraid\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1149926386",
@@ -508,7 +508,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/grishahq/nanoClaw.git\ncd nanoClaw\n\npip install -r requirements.txt\npython main.py",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1152161966",
@@ -524,7 +524,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/acidoom/OpenClaw-app.git\ncd OpenClaw-app\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1161458413",
@@ -551,7 +551,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/sameeerkashyap/awesome-claw.git\ncd awesome-claw\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1148115338",
@@ -567,7 +567,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/liteclaw/liteclaw.git\ncd liteclaw\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1181280678",
@@ -598,7 +598,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/flutterclaw/flutterclaw.git\ncd flutterclaw\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1132383905",
@@ -625,7 +625,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/ddrayne/openclaw-homeassistant.git\ncd openclaw-homeassistant\n\npip install -r requirements.txt\npython main.py",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1196972539",
@@ -641,7 +641,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/bobosdaddy/claw-friends.git\ncd claw-friends\n\nchmod +x setup.sh\n./setup.sh",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1168195673",
@@ -657,14 +657,14 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/rayclaw/rayclaw.git\ncd rayclaw\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1158624538",
     "title": "opencrow",
     "description": "Personal AI assistant via Matrix Chat - A slightly saner alternative to OpenClaw",
     "url": "https://github.com/pinpox/opencrow",
-    "stars": 55,
+    "stars": 56,
     "author": "pinpox",
     "language": "Go",
     "topics": [
@@ -680,7 +680,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/pinpox/opencrow.git\ncd opencrow\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1158513680",
@@ -696,7 +696,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/Snehal-Reddy/iCrab.git\ncd iCrab\n",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1188766178",
@@ -732,7 +732,7 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/realactivity/tula.git\ncd tula\n\nnpm install\nnpm start",
-    "collectedAt": "2026-12-17T01:40:14.759Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   },
   {
     "id": "1196753601",
@@ -748,6 +748,6 @@
       "自动化任务"
     ],
     "codeSnippet": "# Clone the repository\ngit clone https://github.com/enftsar-coder/egemen-erc8004-registration.json.git\ncd egemen-erc8004-registration.json\n",
-    "collectedAt": "2026-12-17T01:40:14.758Z"
+    "collectedAt": "2026-12-18T00:00:21.442Z"
   }
 ]
